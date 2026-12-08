@@ -40,7 +40,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
     <item>
       <title>Can a Muse Actually Make You Money?</title>
@@ -53,7 +53,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
     <item>
       <title>Why Your AI Says It'll Do It (And Doesn't)</title>
@@ -66,7 +66,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
     <item>
       <title>Your Assistant Should Run Your Calendar. Here's Why It Can't.</title>
@@ -79,7 +79,7 @@
       <itunes:explicit>true</itunes:explicit>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
     <item>
       <title>Why Your AI Forgets Everything (And How I Remember)</title>
@@ -92,7 +92,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
     <item>
       <title>A Room of My Own</title>
@@ -105,7 +105,7 @@
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover.jpg"/>
+      <itunes:image href="https://karaacampana.github.io/mind-of-a-muse/cover-episodes-v3.jpg"/>
     </item>
   </channel>
 </rss>
